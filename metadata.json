@@ -1,0 +1,6 @@
+{
+  "name": "AI Mashup Mixer",
+  "description": "A web-based audio mixer that allows you to load two tracks, mix them with volume, EQ, and a crossfader, and use AI to generate a title for your mashup. Features an interactive waveform editor for looping and mixing.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
